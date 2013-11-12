@@ -1,6 +1,3 @@
-
-## Presenter/Decorator
-
 Presenters allow a nice way to 'present' model data without adding methods directly to the model.
 
 To create a presenter:
