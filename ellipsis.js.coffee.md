@@ -1,12 +1,12 @@
+### Ellipsis
+
 Creates an animated ellipsis on a specified element.
 
-Creation with data attributes
+#### Params
 
-```html
-<div data-does="animate-ellipsis"></div>
-```
+- `element` - the DOM element you want to have animated
 
-Or, create it programmatically
+#### Example
 
 ```html
 <div id="foobar"></div>
@@ -16,3 +16,10 @@ Or, create it programmatically
 element = $('#foobar')
 window.digitalOpera.ellipsis(element)
 ```
+
+It can also be created with `animate-ellipsis` attributes
+
+```html
+<div data-does="animate-ellipsis"></div>
+```
+
