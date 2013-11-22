@@ -2,7 +2,12 @@
 
 Determines whether a click event is outside of an element.
 
-Example:
+#### Params
+
+- `event` - The click event you wish to test against
+- `element` - DOM element
+
+#### Example
 
 ```
 <div id="foobar">
