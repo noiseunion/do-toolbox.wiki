@@ -6,6 +6,6 @@ Pulls in all Digital Opera Javascript assets
 
 or
 
-```coffee
+```coffeescript
 #= require digital_opera/digital_opera
 ```
