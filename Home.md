@@ -6,6 +6,12 @@ independently, and then we thought...maybe someone else would find them useful t
 
 If you do find this Gem to be useful, please let us know.
 
+### Version 0.0.11
+
+- Added a simple DSL for defining which Presenter methods should be included in as_json output
+- Added support for wrapping a collection of objects with a presenter
+- more to be added
+
 ### Version 0.0.7
 
 - [DigitalOpera::Presenter::Base](https://github.com/noiseunion/do-toolbox/wiki/DigitalOpera::Presenter::Base)
