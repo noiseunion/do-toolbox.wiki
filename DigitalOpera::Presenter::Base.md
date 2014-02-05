@@ -49,7 +49,36 @@ user.first_name
 # => Chuck
 ```
 
+#### Wrap a collection
+
+If you need to wrap a collection of objects in your Presenter, you can use the `wrap` method.
+
+```ruby
+## Will return the collection with each object in the collection having been 
+## wrapped in the presenter.
+##
+@users = UserPresenter.wrap(User.all)
+```
 ### Methods
+
+#### include_in_json
+Allows you to define which methods should be included in your presenters output to json using the as_json or to_json methods. This is a class method and is defined on your Presenter class.
+
+```ruby
+class MyPresenter < DigitalOpera::Presenter::Base
+  include_in_json :name, :avatar_url
+
+  def name
+    [self.first_name, self.last_name].join(" ")
+  end
+
+  def avatar_url
+    Gravatar.new(self.email).url
+  end
+end
+```
+
+Using the presenter above, we will see the output of name and avatar url be included in the json generated when calling the `.as_json` or `.to_json` methods.
 
 #### source
 The SimpleDelegator class makes your decorated model available using `__getobj__`.  We think this is ugly and no good.  So we added a simple helper method to the base class called `source` that makes everything all better.
