@@ -1,4 +1,4 @@
-![Digital Opera, LLC](http://digitalopera.com/wp-content/uploads/2013/10/large-logo.png)
+![Digital Opera, LLC](http://digitalopera.com/wp-content/uploads/2014/03/logo-symbol-text-orange-gary.png)
 
 This Gem was created to store all of the crazy tricks, hacks and practices used by Digital Opera in various Ruby 
 based projects.  We figured it was easier to throw them all in a Gem than to keep copying them into projects 
