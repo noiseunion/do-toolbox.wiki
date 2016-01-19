@@ -72,7 +72,7 @@ Finds a state abbreviation by name
 
 ##### Example
 ```ruby
-DigitalOpera::States.find_name_by_abbreviation('Minnesota')
+DigitalOpera::States.find_abbreviation_by_name('Minnesota')
 # ==> 'MN'
 ```
 
